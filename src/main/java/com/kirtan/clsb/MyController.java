@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
@@ -16,5 +17,10 @@ public class MyController {
 			la.add("Sqrt = "+Math.sqrt(i));
 		}
 		return la;
+	}
+	
+	@PostMapping("/sec")
+	public String retStra() {
+		return "Post method service return";
 	}
 }
